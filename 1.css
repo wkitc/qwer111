@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0b0f14;
+  color: #e5e7eb;
+}
+
+/* Размытый фон */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("https://i.pinimg.com/736x/91/ad/44/91ad44dd8e307bb4aedfbae5fbfc0d47.jpg")
+    center / cover no-repeat;
+  filter: blur(12px) brightness(0.3);
+  transform: scale(1.15);
+  z-index: -1;
+}
+
+/* ===== Topbar (как SoundCloud) ===== */
+.topbar {
+  height: 60px;
+  background: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid #1f2933;
+}
+
+.logo {
+  font-weight: 600;
+  color: #3b82f6;
+  letter-spacing: 1px;
+}
+
+.topbar nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.topbar nav a:hover {
+  color: #3b82f6;
+}
+
+/* ===== Layout ===== */
+.container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== Hero ===== */
+.hero {
+  margin-bottom: 50px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  background: #3b82f6;
+  border: none;
+  padding: 12px 28px;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 3px;
+  box-shadow: 0 0 25px rgba(59,130,246,0.4);
+}
+
+.primary-btn:hover {
+  box-shadow: 0 0 40px rgba(59,130,246,0.7);
+}
+
+/* ===== Tracks (SoundCloud vibe) ===== */
+.tracks h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.track:hover {
+  border-color: #3b82f6;
+}
+
+.cover {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  margin-right: 15px;
+}
+
+.info {
+  flex: 1;
+}
+
+.artist {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.title {
+  display: block;
+  font-size: 15px;
+}
+
+.wave {
+  height: 6px;
+  margin-top: 6px;
+  background: linear-gradient(
+    to right,
+    #1e293b 30%,
+    #3b82f6 30%,
+    #3b82f6 60%,
+    #1e293b 60%
+  );
+}
+
+/* Play button */
+.play {
+  background: none;
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.play:hover {
+  background: #3b82f6;
+  color: #020617;
+}
